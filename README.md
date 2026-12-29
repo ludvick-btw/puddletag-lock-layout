@@ -24,7 +24,7 @@ Then in puddletag: *Edit → Preferences → Plugins*, tick **Lock layout at sta
 
 ## Translations
 
-The plugin speaks the language puddletag runs in, when it has a translation for it.
+**New translations are very welcome!** The plugin speaks the language puddletag runs in, when it has a translation for it.
 Translations are Qt Linguist files in `translations/`: `lock_layout_pl.ts` (Polish) and its compiled `lock_layout_pl.qm`.
 
 To add a language, e.g. German:

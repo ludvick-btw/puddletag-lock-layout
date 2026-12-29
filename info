@@ -1,0 +1,6 @@
+[info]
+name = Lock layout at start
+author = ludvick-btw
+version = 0.5
+puddletag_version = 3.0.0
+description = Hides the title bars of puddletag's panels at every start (Lock Layout). Plugins → Lock layout turns it off and on.

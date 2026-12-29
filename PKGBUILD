@@ -1,4 +1,4 @@
-# Maintainer: ludvick-btw
+# Maintainer: Tomasz 'Ludvick' Niedzielski <ludvick@archlabs>
 pkgname=puddletag-lock-layout-git
 _name=puddletag-lock-layout
 pkgver=0

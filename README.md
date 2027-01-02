@@ -39,3 +39,12 @@ After changing texts in `__init__.py`, refresh the `.ts` files with
 ## License
 
 GPL-3.0-or-later, like puddletag.
+
+## Versions
+
+To build an older version, put its commit at the end of `source=` in the PKGBUILD, e.g. `git+…/puddletag-lock-layout.git#commit=a00e5c4`.
+
+| Version | Commit |
+|---|---|
+| 0.6 | `a00e5c4` |
+| 0.5 | `ac3a661` |
